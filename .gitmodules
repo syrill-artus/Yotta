@@ -1,0 +1,6 @@
+[submodule "Plugins/CommonTime"]
+	path = Plugins/CommonTime
+	url = http://carnetdebord.jonathanchassaing.fr:3000/Ange/Unreal-CommonTime
+[submodule "Plugins/DTFluxAPI"]
+	path = Plugins/DTFluxAPI
+	url = http://carnetdebord.jonathanchassaing.fr:3000/Ange/DTFluxAPI
